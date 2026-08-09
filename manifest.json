@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YellowPages Scraper",
+  "version": "1.0",
+  "permissions": ["storage", "scripting", "tabs"],
+  "host_permissions": ["https://www.yellowpages.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
